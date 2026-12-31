@@ -1,14 +1,18 @@
-SURESH & ZEEVIKA WEDDING INVITATION
+ZEEVIKA & SURESH — WEDDING INVITATION
 
-Open index.html in a browser to preview the recreated mobile-first invitation.
+DEPLOY
+1. Extract this ZIP.
+2. Upload the complete folder contents (index.html and assets folder) to a new GitHub repository, or drag the extracted folder into a static hosting service such as Netlify Drop.
+3. For Vercel: create a new project, import the repository, keep Framework Preset as Other, leave Build Command empty, and deploy.
 
-Deployment (free options):
-- Netlify Drop: visit https://app.netlify.com/drop and drag the extracted project folder (or a ZIP if accepted) onto the page. Sign up for a free account if prompted.
-- GitHub Pages: create a repository, upload the project files, then enable Pages from Settings.
+INCLUDED
+- Responsive invitation website with supplied screenshots and wedding artwork.
+- Green Zeevan Weds Suresh logo image cropped from the invitation photo.
+- Updated name order and family order.
+- Satsang + Preet Bhoj (9 Jan 2027), Geet/Tappe (11 Jan), Haldi (17 Jan 11 AM), Mehndi (17 Jan 6 PM), Shagun (16 Jan), Wedding (18 Jan), Reception (19 Jan).
+- Google Maps search links for Mehta Palace, BMS Farm and SK Farms.
+- User-supplied Ikko Rang MP3. Browsers block autoplay until a visitor interacts; tapping the opening invitation starts the music. The floating record button pauses/resumes it.
+- Interactive tap-to-reveal hearts and a local guest-wishes form.
 
-Notes:
-- This is a recreated static site based on the publicly accessible original invitation and the screenshots/details supplied in chat.
-- Existing original ceremony artwork is loaded from the original public website's image URLs. Keep the original site online for those images to continue appearing. If the original host is taken down, download/copy those image assets into the assets folder and update the image src paths.
-- The record-player button is visual only because no audio file was exposed in the public page content.
-- Guest wishes display locally in the visitor's browser; there is no shared database/backend.
-- Dates and times implemented as requested: Satsang 9 Jan 1–2:30 PM; Preet Bhoj 9 Jan 3 PM onwards; Geet/Tappe 11 Jan 6 PM onwards; Mehndi 17 Jan 6 PM onwards; Haldi 17 Jan 11 PM onwards. Existing Shagun 16 Jan 12 PM, Wedding 18 Jan 6 PM, Reception 19 Jan 6 PM retained from the original invitation.
+IMPORTANT
+The original website's source repository was not supplied. This is a deployable reconstruction based on the screenshots and assets provided in chat, not the original source code. Some supplied screenshot artwork is retained as images; the added ceremony cards and updated content are built as HTML. Google Maps buttons open venue search results; confirm the exact pin if you have a venue-specific share link.
